@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\hp\\OneDrive\\Desktop\\TAP\\dotnet\\helloapp\\helloapp.csproj": {}
+    "D:\\git hub\\dotnet\\dotnet\\helloapp\\helloapp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\hp\\OneDrive\\Desktop\\TAP\\dotnet\\helloapp\\helloapp.csproj": {
+    "D:\\git hub\\dotnet\\dotnet\\helloapp\\helloapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\hp\\OneDrive\\Desktop\\TAP\\dotnet\\helloapp\\helloapp.csproj",
+        "projectUniqueName": "D:\\git hub\\dotnet\\dotnet\\helloapp\\helloapp.csproj",
         "projectName": "helloapp",
-        "projectPath": "C:\\Users\\hp\\OneDrive\\Desktop\\TAP\\dotnet\\helloapp\\helloapp.csproj",
+        "projectPath": "D:\\git hub\\dotnet\\dotnet\\helloapp\\helloapp.csproj",
         "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\hp\\OneDrive\\Desktop\\TAP\\dotnet\\helloapp\\obj\\",
+        "outputPath": "D:\\git hub\\dotnet\\dotnet\\helloapp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
