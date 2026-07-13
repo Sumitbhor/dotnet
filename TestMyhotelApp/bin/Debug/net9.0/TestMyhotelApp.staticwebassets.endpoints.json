@@ -897,6 +897,88 @@
       ]
     },
     {
+      "Route": "images/andabhurji.cwcs1et4dp.jpg",
+      "AssetFile": "images/andabhurji.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "216583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Jul 2026 10:31:43 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cwcs1et4dp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo="
+        },
+        {
+          "Name": "label",
+          "Value": "images/andabhurji.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/andabhurji.jpg",
+      "AssetFile": "images/andabhurji.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "216583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Jul 2026 10:31:43 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo="
+        }
+      ]
+    },
+    {
       "Route": "js/site.js",
       "AssetFile": "js/site.js.gz",
       "Selectors": [

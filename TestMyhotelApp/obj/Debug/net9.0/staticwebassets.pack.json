@@ -13,6 +13,10 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\images\\andabhurji.jpg",
+      "PackagePath": "staticwebassets\\images\\andabhurji.jpg"
+    },
+    {
       "Id": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "I59Hrm2IIoz4srvup/1J795mrz8kCNoEuC5KInEzWoA=",
+  "Hash": "NUz7aCbjuWzNkYlMw8WY2iowOQ+Dxm/kC/Oy04bZX4k=",
   "Source": "TestMyhotelApp",
   "BasePath": "_content/TestMyhotelApp",
   "Mode": "Default",
@@ -1443,6 +1443,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\images\\andabhurji.jpg",
+      "SourceId": "TestMyhotelApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\",
+      "BasePath": "_content/TestMyhotelApp",
+      "RelativePath": "images/andabhurji#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cwcs1et4dp",
+      "Integrity": "TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\andabhurji.jpg"
     },
     {
       "Identity": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\js\\site.js",
@@ -3320,6 +3341,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+        }
+      ]
+    },
+    {
+      "Route": "images/andabhurji.cwcs1et4dp.jpg",
+      "AssetFile": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\images\\andabhurji.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "216583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Jul 2026 10:31:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cwcs1et4dp"
+        },
+        {
+          "Name": "label",
+          "Value": "images/andabhurji.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo="
+        }
+      ]
+    },
+    {
+      "Route": "images/andabhurji.jpg",
+      "AssetFile": "D:\\git hub\\dotnet\\TestMyhotelApp\\wwwroot\\images\\andabhurji.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "216583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 10 Jul 2026 10:31:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TJkhZs7ZZ2hflEjp169RVfwJT+kMIPk1B9EHW2QGxvo="
         }
       ]
     },
