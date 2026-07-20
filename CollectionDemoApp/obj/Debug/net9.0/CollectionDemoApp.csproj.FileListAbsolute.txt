@@ -1,0 +1,15 @@
+D:\git hub\dotnet\CollectionDemoApp\bin\Debug\net9.0\CollectionDemoApp.exe
+D:\git hub\dotnet\CollectionDemoApp\bin\Debug\net9.0\CollectionDemoApp.deps.json
+D:\git hub\dotnet\CollectionDemoApp\bin\Debug\net9.0\CollectionDemoApp.runtimeconfig.json
+D:\git hub\dotnet\CollectionDemoApp\bin\Debug\net9.0\CollectionDemoApp.dll
+D:\git hub\dotnet\CollectionDemoApp\bin\Debug\net9.0\CollectionDemoApp.pdb
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.AssemblyInfoInputs.cache
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.AssemblyInfo.cs
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.csproj.CoreCompileInputs.cache
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.sourcelink.json
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.dll
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\refint\CollectionDemoApp.dll
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.pdb
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\CollectionDemoApp.genruntimeconfig.cache
+D:\git hub\dotnet\CollectionDemoApp\obj\Debug\net9.0\ref\CollectionDemoApp.dll

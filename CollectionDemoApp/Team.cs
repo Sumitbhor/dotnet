@@ -21,6 +21,21 @@ public class Team
          players[10] = new Player(11, "Emiliano Martinez", 23, "Goalkeeper", 34, "Argentina", 1300000m);
     }
 
+    public Team(Player[] players)
+    {
+        this.players[0] = players[0];       
+        this.players[1] =players[1];
+        this.players[2] =players[2];
+        this.players[3] =players[3];
+        this.players[4] =players[4];
+        this.players[5] =players[5];
+        this.players[6] =players[6];
+        this.players[7] =players[7];
+        this.players[8] =players[8];
+        this.players[9] =players[9];
+        this.players[10]=players[10];
+    }
+
     // Indexer
    public Player this[int index]
     {
