@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "John",
+    "Age": 30,
+    "Position": "Manager",
+    "salary": 50000
+  },
+  {
+    "Name": "Jane",
+    "Age": 25,
+    "Position": "Developer",
+    "salary": 40000
+  },
+  {
+    "Name": "Bob",
+    "Age": 35,
+    "Position": "Designer",
+    "salary": 45000
+  }
+]

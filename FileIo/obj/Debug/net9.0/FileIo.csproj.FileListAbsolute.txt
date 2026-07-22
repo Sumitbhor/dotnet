@@ -1,0 +1,15 @@
+D:\git hub\dotnet\FileIo\bin\Debug\net9.0\FileIo.exe
+D:\git hub\dotnet\FileIo\bin\Debug\net9.0\FileIo.deps.json
+D:\git hub\dotnet\FileIo\bin\Debug\net9.0\FileIo.runtimeconfig.json
+D:\git hub\dotnet\FileIo\bin\Debug\net9.0\FileIo.dll
+D:\git hub\dotnet\FileIo\bin\Debug\net9.0\FileIo.pdb
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.GeneratedMSBuildEditorConfig.editorconfig
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.AssemblyInfoInputs.cache
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.AssemblyInfo.cs
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.csproj.CoreCompileInputs.cache
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.sourcelink.json
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.dll
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\refint\FileIo.dll
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.pdb
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\FileIo.genruntimeconfig.cache
+D:\git hub\dotnet\FileIo\obj\Debug\net9.0\ref\FileIo.dll
