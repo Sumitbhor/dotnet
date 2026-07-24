@@ -5,6 +5,7 @@ class Employee
     public int Age { get; set; }
     public string Position { get; set; }
     public int salary { get; set; }
+    
     public Employee(string name, int age, string position, int Salary)
     {
         Name = name;
@@ -18,5 +19,5 @@ class Employee
         Console.WriteLine($"Name: {Name}, Age: {Age}, Position: {Position}, Salary: {salary}");
     }
 
-    
+
 }

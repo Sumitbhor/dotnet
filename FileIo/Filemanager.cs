@@ -4,7 +4,7 @@ using HR ;
 
 class FileManager
 {
-    public void serialize(List<Employee> employees, string filename)
+    public static void serialize(List<Employee> employees, string filename)
     {
         var options = new JsonSerializerOptions { 
             IncludeFields = true,
@@ -15,7 +15,7 @@ class FileManager
         File.WriteAllText(filename, employeesJson);
     }
 
-    public List<Employee> deserialize(string filename)
+    public static List<Employee> deserialize(string filename)
     {
         string employeesJson = File.ReadAllText(filename);
         var options = new JsonSerializerOptions { 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj": {}
+    "D:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj": {}
   },
   "projects": {
-    "d:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj": {
+    "D:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj",
+        "projectUniqueName": "D:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj",
         "projectName": "simpleapp",
-        "projectPath": "d:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj",
+        "projectPath": "D:\\git hub\\dotnet\\Tryouts\\simpleapp\\simpleapp.csproj",
         "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "d:\\git hub\\dotnet\\Tryouts\\simpleapp\\obj\\",
+        "outputPath": "D:\\git hub\\dotnet\\Tryouts\\simpleapp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"

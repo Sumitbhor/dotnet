@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Timepass")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6718a9fa25c7b1609b57ec867f3925d20929abe6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e716c1102826153e8a5441c0e36533207fa1782c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Timepass")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Timepass")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

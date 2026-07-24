@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FileIo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e68a588b5aad0fcec13e5cf18221e3319092eeff")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e716c1102826153e8a5441c0e36533207fa1782c")]
 [assembly: System.Reflection.AssemblyProductAttribute("FileIo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FileIo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
