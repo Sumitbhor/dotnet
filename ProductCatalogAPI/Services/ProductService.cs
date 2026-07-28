@@ -13,6 +13,7 @@ public class ProdutService
     public static List<Product> GetAll()
     {
         return products;
+        // Thread.Sleep(30000);
     }
 
     public static string InsertProduct(Product product)
