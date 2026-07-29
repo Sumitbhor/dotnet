@@ -1,0 +1,6 @@
+@HRAsyncWebApi_HostAddress = http://localhost:5290
+
+GET {{HRAsyncWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
