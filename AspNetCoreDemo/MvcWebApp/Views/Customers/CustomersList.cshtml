@@ -1,0 +1,13 @@
+@model List<MvcWebApp.Models.Customer>;
+<h1>Customers List</h1>
+</hr>
+@foreach (Customer customer in Model)
+{
+    <div>
+        <h3>@customer.Name</h3>
+        <p>Email: @customer.Email</p>
+        <p>Phone: @customer.Phone</p>
+        <p>State: @customer.State</p>
+    </div>
+    <hr />
+}

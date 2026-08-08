@@ -7,9 +7,7 @@
 <h2>Add Product To Cart</h2>
 <hr />
 
-<form asp-action="AddToCart" asp-controller="Cart" method="post">
-
-    <input type="hidden"  name="Id"  value="@Model.Id" />
+    <form asp-action="AddToCart" asp-controller="Cart" method="post">
 
     <table border="1" cellpadding="8">
 
@@ -28,10 +26,7 @@
             <td>₹@Model.Price</td>
         </tr>
 
-        <tr>
-            <td><b>Available Stock</b></td>
-            <td>25</td>
-        </tr>
+        
 
         <tr>
             <td><b>Description</b></td>
@@ -43,7 +38,8 @@
         <tr>
             <td><label>Quantity</label></td>
             <td>
-                <input type="number" name="Quantity"   value="1"    min="1"  max="25"    required />
+                <input type="hidden" name="id" value="@Model.Id" />
+                <input type="number" name="quantity" value="" required />
             </td>
         </tr>
     </table>
@@ -61,6 +57,8 @@
         </tr>
     </table>
 </form>
+}
+
 <br />
 
 <h3>Product Summary</h3>

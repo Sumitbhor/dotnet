@@ -1,0 +1,80 @@
+@model List<MvcWebApp.Models.CartItem>
+
+<h2>Shopping Cart</h2>
+<h3>Actions </h3>
+    <a asp-controller="product" asp-action="list" class="btn btn-primary">Continue Shopping</a>
+    <a action="" asp-controller="Cart" asp-action="Clear" class="btn btn-danger">Clear Cart</a>
+    @* <a action="" asp-controller="Cart" asp-action="Checkout" class="btn btn-danger">Checkout</a> *@
+
+
+@if (Model.Any())
+{
+        <table class="table">
+            <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Product.Name</td>
+                    <td>@item.Product.Price.ToString("C")</td>
+                    <td>@item.Quantity</td>
+                    <td>@(item.Product.Price * item.Quantity).ToString("C")</td>
+                    <td>
+                        <a asp-controller="Cart" asp-action="Remove" asp-route-id="@item.Product.Id" class="btn btn-danger">Remove</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+       
+            <table border="1" cellpadding="8">
+                <tr>
+                    <td><b>Subtotal</b></td>
+                    <td>₹57,200</td>
+                </tr>
+                <tr>
+                    <td><b>Discount</b></td>
+                    <td>₹2,200</td>
+                </tr>
+
+                <tr>
+                    <td><b>Shipping Charges</b></td>
+                    <td>₹200</td>
+                </tr>
+
+                <tr>
+                    <td><b>GST (18%)</b></td>
+                    <td>₹9,900</td>
+                </tr>
+
+                <tr>
+                    <td><b>Grand Total</b></td>
+                    <td><b>₹65,100</b></td>
+                </tr>
+            </table>
+   
+
+
+  
+<h3>Shopping Tips</h3>
+
+<ul>
+    <li>Free delivery on orders above ₹5,000.</li>
+    <li>You can update quantities during checkout.</li>
+    <li>Items in your cart are reserved for a limited time.</li>
+    <li>Apply coupon codes during checkout to receive discounts.</li>
+</ul>
+
+}
+else
+{
+    <p>Your cart is empty.</p>
+}

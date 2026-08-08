@@ -6,7 +6,7 @@ namespace MvcWebApp.Controllers;
 
 public class CartController : Controller
 {
-    private static List<CartItem> cart = new List<CartItem>();
+    public  static List<CartItem> cart = new List<CartItem>();
 
     public IActionResult Index()
     {
@@ -16,35 +16,45 @@ public class CartController : Controller
     [HttpGet]
     public IActionResult AddToCart(int id)
     {
-        Product product = new Product();
+        Product product = ProductController.products.FirstOrDefault(p => p.Id == id);
+       
+        
         return View(product);
     }
-
+    
     [HttpPost]
 
-    public IActionResult AddToCart(int id, int qunatity)
+    public IActionResult AddToCart(int id, int quantity)
     {
-        CartItem item = cart.FirstOrDefault(cart => cart.Product.Id == id);
-        if (item == null)
+         Product product = ProductController.products.FirstOrDefault(p => p.Id == id);
+       
+         if(product == null)
         {
-            Product product = new Product();
-            cart.Add(new CartItem()
-            {
-                Product = product,
-                Qunatity = qunatity
-            });
+            return NotFound();
         }
         else
         {
-            item.Qunatity += qunatity;
+            CartItem? item = cart.FirstOrDefault(c => c.Product.Id == id);
+            if (item != null)
+            {
+                item.Quantity+= quantity;
+            }
+            else
+            {
+                cart.Add(new CartItem
+                {
+                    Product = product,
+                    Quantity = quantity
+                });
+            }
         }
 
-        return RedirectToAction("Index");
+        return RedirectToAction("Index", "Home");
 
     }
     public IActionResult Remove(int id)
     {
-        CartItem item = cart.FirstOrDefault(c => c.Product.Id == id);
+        CartItem? item = cart.FirstOrDefault(c => c.Product.Id == id);
 
         if (item != null)
         {
@@ -61,10 +71,10 @@ public class CartController : Controller
     }
 
 
-        public IActionResult Checkout()
-        {
-            ViewBag.TotalAmount = cart.Sum(c => c.Product.Price * c.Qunatity);
+        // public IActionResult Checkout()
+        // {
+        //     ViewBag.TotalAmount = cart.Sum(c => c.Product.Price * c.Quantity);
 
-            return View();
-        }   
+        //     return View();
+        // }   
 }

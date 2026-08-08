@@ -2,54 +2,53 @@ using Microsoft.AspNetCore.Mvc;
 using ECommercePortal.Models;
 using MvcWebApp.Models;
 
-namespace ECommercePortal.Controllers;
+namespace MvcWebApp.Controllers;
 
 public class AuthController: Controller
 {
     [HttpGet]
     public IActionResult Login()
     {
-        Credentials credentials = new Credentials();
-        credentials.UserName = "Summit ";
-        credentials.Password = "Sumit1@2";
-
-        return View(credentials);
-  
-    }
+        
+        return View();
+  }
 
     [HttpPost]
 
-    public IActionResult Login (Credentials credentials)
+    public IActionResult Login (Customer credentials)
     {
-        if(credentials.UserName== "Sumit"&& credentials.Password == "Sumit1@2")
+        Customer? customer = CustomersController.customers.FirstOrDefault(c => c.Email == credentials.Email && c.Password == credentials.Password);
+
+        if (customer != null)
         {
-            return RedirectToAction("WelCome", "Home");
+            return RedirectToAction("Index", "Home");
         }
         else
         {
-            ViewData["Message"]= "Invalid User Name or Password";
+            ViewData["Message"] = "Invalid email or password.";
             return View();
         }
     }
 
     [HttpGet]
     public IActionResult Register()
-    {
-        Employee customer = new Employee();
-        return View(customer);
+    { 
+        return View();
     }
 [HttpPost]
-    public IActionResult Register(Employee employee)
+    public IActionResult Register(Customer customer )
     {
-
-        Console.WriteLine(employee.Name);
-        Console.WriteLine(employee.Email);
-        Console.WriteLine(employee.Phone);
-        Console.WriteLine(employee.State);
-        Console.WriteLine(employee.Password);
-
-
-        return  RedirectToAction("Login");
+        if (customer.ConfirmPassword != customer.Password)
+        {
+            ViewData["Message"] = "Password and Confirm Password do not match.";
+            return View();
+        }
+        else
+        {
+            CustomersController.customers.Add(customer);
+            return  RedirectToAction("Login");
+        }
+        
     }
 
     public IActionResult ChangePassword()

@@ -4,9 +4,9 @@ namespace MvcWebApp.Models;
 
 public class CartItem
 {
-    public Product? Product{ get; set;}
+    public Product Product { get; set; }
 
-    public int Qunatity {get; set;}
+    public int Quantity { get; set; }
     public decimal UnitPrice
         {
             get
@@ -20,13 +20,13 @@ public class CartItem
         {
             get
             {
-                return Product.Price * Qunatity;
+                return Product.Price * Quantity;
             }
         }
 
         public override string ToString()
         {
-            return $"{Product.Name}  Qty: {Qunatity}  Total: ₹{TotalAmount}";
+            return $"{Product.Name}  Qty: {Quantity}  Total: ₹{TotalAmount}";
         }
     }
 

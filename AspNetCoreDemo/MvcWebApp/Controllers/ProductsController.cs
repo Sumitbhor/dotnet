@@ -6,7 +6,7 @@ using System.Runtime.InteropServices;
 
 public class ProductController : Controller
 {
-    private static List<Product> products = new List<Product>
+    public static List<Product> products = new List<Product>
     {
         new Product{Id = 101, Name= "Laptop", Description= "HP Laptop", Price = 50000},
         new Product{Id = 102, Name= "Mobile", Description= "Samsung Mobile", Price = 20000},
@@ -22,7 +22,7 @@ public class ProductController : Controller
 
     public IActionResult Details(int id)
     {
-        Product product = products.FirstOrDefault(p => p.Id == id);
+        Product? product = products.FirstOrDefault(p => p.Id == id);
 
         if (product == null)
         {
@@ -49,7 +49,7 @@ public class ProductController : Controller
     [HttpGet]
     public IActionResult Update(int id)
     {
-        Product product = products.FirstOrDefault(p => p.Id == id);
+        Product? product = products.FirstOrDefault(p => p.Id == id);
 
         if (product == null)
         {
@@ -58,10 +58,37 @@ public class ProductController : Controller
 
         return View(product);
     }
+
+    [HttpPost]
+    public IActionResult Update(Product product)
+    {
+        Product? existingProduct = products.FirstOrDefault(p => p.Id == product.Id);
+         if (existingProduct != null)
+        {
+            products.Remove(existingProduct);
+        }
+        products.Add(product);
+        return RedirectToAction("List");
+    
+    }
+
+    [HttpGet]
+    public IActionResult Remove(int id)
+    {
+         Product? product = products.FirstOrDefault(p => p.Id == id);
+
+        if (product == null)
+        {
+            return NotFound();
+        }
+
+        return View(product);
+        
+    }
     [HttpPost]
     public IActionResult Remove(Product product)
     {
-        Product existingProduct =
+        Product? existingProduct =
             products.FirstOrDefault(p => p.Id == product.Id);
 
         if (existingProduct != null)
