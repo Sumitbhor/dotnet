@@ -1,5 +1,13 @@
 namespace MvcWebApp.Models
 {
+ 
+    public enum Category
+{
+    Electronics,
+    Clothing,
+    Food,
+    Books
+}
     public class Product
     {
         public int Id { get; set; }
@@ -7,10 +15,12 @@ namespace MvcWebApp.Models
         public decimal Price { get; set; }
         public string Description { get; set; }
 
-        override
-        public string ToString()
+        public Category Category { get; set; }
+        public int StockQuantity { get; set; }
+
+        public override string ToString()
         {
-            return $"Id: {Id}, Name: {Name}, Price: {Price}, Description: {Description}";
+            return $"Id: {Id}, Name: {Name}, Price: {Price}, Description: {Description}, Stock Quantity: {StockQuantity}";
         }
     }
 }

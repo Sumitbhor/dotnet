@@ -15,9 +15,9 @@ public class AuthController: Controller
 
     [HttpPost]
 
-    public IActionResult Login (Customer credentials)
+    public IActionResult Login (User credentials)
     {
-        Customer? customer = CustomersController.customers.FirstOrDefault(c => c.Email == credentials.Email && c.Password == credentials.Password);
+        User? customer = CustomersController.customers.FirstOrDefault(c => c.Email == credentials.Email && c.Password == credentials.Password);
 
         if (customer != null)
         {
@@ -36,7 +36,7 @@ public class AuthController: Controller
         return View();
     }
 [HttpPost]
-    public IActionResult Register(Customer customer )
+    public IActionResult Register(User customer )
     {
         if (customer.ConfirmPassword != customer.Password)
         {

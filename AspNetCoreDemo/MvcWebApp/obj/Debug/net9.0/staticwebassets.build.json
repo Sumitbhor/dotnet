@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "Tcd+5bqtvVv7aTHop2hPQSEIL/yFK2pKxsxMdomnm7Q=",
+  "Hash": "0IB8tTD9A3+oedHomaozF0o8qsSQjkm+lN+ShlOJrEU=",
   "Source": "MvcWebApp",
   "BasePath": "_content/MvcWebApp",
   "Mode": "Default",
@@ -185,12 +185,12 @@
       "OriginalItemSpec": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-b9sayid5wm.gz",
+      "Identity": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-h70lnzxrru.gz",
       "SourceId": "MvcWebApp",
       "SourceType": "Discovered",
       "ContentRoot": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/MvcWebApp",
-      "RelativePath": "css/site#[.{fingerprint=b9sayid5wm}]?.css.gz",
+      "RelativePath": "css/site#[.{fingerprint=h70lnzxrru}]?.css.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -199,8 +199,8 @@
       "RelatedAsset": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\css\\site.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "0suozzrugb",
-      "Integrity": "0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y=",
+      "Fingerprint": "gtcyedgkgp",
+      "Integrity": "ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\css\\site.css"
@@ -1214,12 +1214,12 @@
       "OriginalItemSpec": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Identity": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-61n19gt1b8.gz",
+      "Identity": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-yklt0d0qer.gz",
       "SourceId": "MvcWebApp",
       "SourceType": "Discovered",
       "ContentRoot": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/MvcWebApp",
-      "RelativePath": "favicon#[.{fingerprint=61n19gt1b8}]?.ico.gz",
+      "RelativePath": "favicon#[.{fingerprint=yklt0d0qer}]?.ico.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -1228,8 +1228,8 @@
       "RelatedAsset": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\favicon.ico",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "nezsohjtde",
-      "Integrity": "wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=",
+      "Fingerprint": "lz3p1kyepx",
+      "Integrity": "jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\favicon.ico"
@@ -1417,8 +1417,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "b9sayid5wm",
-      "Integrity": "j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=",
+      "Fingerprint": "h70lnzxrru",
+      "Integrity": "TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
@@ -1438,8 +1438,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "61n19gt1b8",
-      "Integrity": "Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=",
+      "Fingerprint": "yklt0d0qer",
+      "Integrity": "fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
@@ -2728,13 +2728,13 @@
   ],
   "Endpoints": [
     {
-      "Route": "css/site.b9sayid5wm.css",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-b9sayid5wm.gz",
+      "Route": "css/site.css",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-h70lnzxrru.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.003134796238"
+          "Quality": "0.000529380625"
         }
       ],
       "ResponseHeaders": [
@@ -2744,19 +2744,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "318"
+          "Value": "1888"
         },
         {
           "Name": "ETag",
-          "Value": "\"0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y=\""
+          "Value": "\"ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
+          "Value": "Tue, 11 Aug 2026 09:02:10 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
+          "Value": "no-cache"
         },
         {
           "Name": "Content-Encoding",
@@ -2772,26 +2772,18 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
+          "Value": "W/\"TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs=\""
         }
       ],
       "EndpointProperties": [
         {
-          "Name": "fingerprint",
-          "Value": "b9sayid5wm"
-        },
-        {
-          "Name": "label",
-          "Value": "css/site.css"
-        },
-        {
           "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
+          "Value": "sha256-TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs="
         }
       ]
     },
     {
-      "Route": "css/site.b9sayid5wm.css",
+      "Route": "css/site.css",
       "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2801,7 +2793,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "667"
+          "Value": "8064"
         },
         {
           "Name": "Content-Type",
@@ -2809,11 +2801,156 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
+          "Value": "\"TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
+          "Value": "Tue, 11 Aug 2026 09:02:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-h70lnzxrru.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Aug 2026 09:02:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.h70lnzxrru.css",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-h70lnzxrru.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000529380625"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1888"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Aug 2026 09:02:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "h70lnzxrru"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.h70lnzxrru.css",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8064"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Aug 2026 09:02:10 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2823,7 +2960,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "b9sayid5wm"
+          "Value": "h70lnzxrru"
         },
         {
           "Name": "label",
@@ -2831,13 +2968,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
+          "Value": "sha256-TafFA23lizMFhp+nXfVa6C9xk4LBSqaJD0ZvLVJ8Dzs="
         }
       ]
     },
     {
-      "Route": "css/site.b9sayid5wm.css.gz",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-b9sayid5wm.gz",
+      "Route": "css/site.h70lnzxrru.css.gz",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-h70lnzxrru.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2846,7 +2983,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "318"
+          "Value": "1888"
         },
         {
           "Name": "Content-Type",
@@ -2854,11 +2991,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y=\""
+          "Value": "\"ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
+          "Value": "Tue, 11 Aug 2026 09:02:10 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2876,7 +3013,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "b9sayid5wm"
+          "Value": "h70lnzxrru"
         },
         {
           "Name": "label",
@@ -2884,316 +3021,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.css",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-b9sayid5wm.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.003134796238"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "318"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.css",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\css\\site.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "667"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.css.gz",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\4a21tx1ozn-b9sayid5wm.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "318"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-0FC1RbVkLkwKhJ1oi+r2Hw4Tm9av6DyJeo95YVvfA3Y="
-        }
-      ]
-    },
-    {
-      "Route": "favicon.61n19gt1b8.ico",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-61n19gt1b8.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000405022276"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2468"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/x-icon"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "61n19gt1b8"
-        },
-        {
-          "Name": "label",
-          "Value": "favicon.ico"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
-        }
-      ]
-    },
-    {
-      "Route": "favicon.61n19gt1b8.ico",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\favicon.ico",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5430"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/x-icon"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "61n19gt1b8"
-        },
-        {
-          "Name": "label",
-          "Value": "favicon.ico"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
-        }
-      ]
-    },
-    {
-      "Route": "favicon.61n19gt1b8.ico.gz",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-61n19gt1b8.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2468"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/x-icon"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "61n19gt1b8"
-        },
-        {
-          "Name": "label",
-          "Value": "favicon.ico.gz"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+          "Value": "sha256-ZJerdvhidrN4XzRivE+hkUKAnzePjHsqhquBPqAF7mw="
         }
       ]
     },
     {
       "Route": "favicon.ico",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-61n19gt1b8.gz",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-yklt0d0qer.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000405022276"
+          "Quality": "0.000012341870"
         }
       ],
       "ResponseHeaders": [
@@ -3203,15 +3042,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2468"
+          "Value": "81024"
         },
         {
           "Name": "ETag",
-          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
+          "Value": "\"jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
+          "Value": "Sun, 01 Mar 2026 06:42:25 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3231,13 +3070,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+          "Value": "W/\"fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+          "Value": "sha256-fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA="
         }
       ]
     },
@@ -3252,7 +3091,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "5430"
+          "Value": "270398"
         },
         {
           "Name": "Content-Type",
@@ -3260,11 +3099,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+          "Value": "\"fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
+          "Value": "Sun, 01 Mar 2026 06:42:25 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3274,13 +3113,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+          "Value": "sha256-fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA="
         }
       ]
     },
     {
       "Route": "favicon.ico.gz",
-      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-61n19gt1b8.gz",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-yklt0d0qer.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3289,7 +3128,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2468"
+          "Value": "81024"
         },
         {
           "Name": "Content-Type",
@@ -3297,11 +3136,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
+          "Value": "\"jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 30 Jul 2026 11:42:55 GMT"
+          "Value": "Sun, 01 Mar 2026 06:42:25 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3319,7 +3158,168 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+          "Value": "sha256-jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.yklt0d0qer.ico",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-yklt0d0qer.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000012341870"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81024"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 01 Mar 2026 06:42:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yklt0d0qer"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.yklt0d0qer.ico",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "270398"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 01 Mar 2026 06:42:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yklt0d0qer"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fhmkOCkuFxqcOrbzxzxPqYBYKTKNB4JoaQCYUIyXtNA="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.yklt0d0qer.ico.gz",
+      "AssetFile": "D:\\git hub\\dotnet\\AspNetCoreDemo\\MvcWebApp\\obj\\Debug\\net9.0\\compressed\\v8ie99lc06-yklt0d0qer.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81024"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 01 Mar 2026 06:42:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yklt0d0qer"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jw47ZUdJ65XvDF3U/7Hnc80f7LXmMcEl1C4Y46V4fUY="
         }
       ]
     },

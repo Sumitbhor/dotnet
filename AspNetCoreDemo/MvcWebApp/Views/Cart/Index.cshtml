@@ -24,9 +24,9 @@
             {
                 <tr>
                     <td>@item.Product.Name</td>
-                    <td>@item.Product.Price.ToString("C")</td>
+                    <td>@item.Product.Price</td>
                     <td>@item.Quantity</td>
-                    <td>@(item.Product.Price * item.Quantity).ToString("C")</td>
+                    <td>@(item.Product.Price * item.Quantity)</td>
                     <td>
                         <a asp-controller="Cart" asp-action="Remove" asp-route-id="@item.Product.Id" class="btn btn-danger">Remove</a>
                     </td>
