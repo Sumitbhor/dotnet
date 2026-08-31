@@ -1,0 +1,51 @@
+
+
+<h2>Checkout</h2>
+
+<div class="checkout-container">
+
+    <h3>Order Summary</h3>
+
+    <div class="total-section">
+        <strong>Total Amount:</strong>
+
+        <span>
+            ₹@ViewBag.TotalAmount
+        </span>
+    </div>
+
+    <form asp-controller="Cart" asp-action="PlaceOrder" method="post">
+
+        <div>
+            <label>Customer Name</label>
+            <input type="text" name="CustomerName" required />
+        </div>
+
+        <br />
+
+        <div>
+            <label>Address</label>
+            <textarea name="Address" required></textarea>
+        </div>
+
+        <br />
+
+        <div>
+            <label>Payment Method</label>
+
+            <select name="PaymentMethod">
+                <option value="COD">Cash on Delivery</option>
+                <option value="UPI">UPI</option>
+                <option value="Card">Card</option>
+            </select>
+        </div>
+
+        <br />
+
+        <button type="submit">
+            Place Order
+        </button>
+
+    </form>
+
+</div>

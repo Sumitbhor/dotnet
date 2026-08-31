@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jL7rpmK1ybQ=",
+  "success": true,
+  "projectFilePath": "D:\\git hub\\dotnet\\AspNetCoreDemo\\WebApiControllers\\WebApiControllers.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.0\\microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

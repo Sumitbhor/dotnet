@@ -6,7 +6,7 @@ namespace MvcWebApp.Controllers;
 
 public class CartController : Controller
 {
-    public  static List<CartItem> cart = new List<CartItem>();
+    public static List<CartItem> cart = new List<CartItem>();
 
     public IActionResult Index()
     {
@@ -16,19 +16,19 @@ public class CartController : Controller
     [HttpGet]
     public IActionResult AddToCart(int id)
     {
-        Product product = ProductController.products.FirstOrDefault(p => p.Id == id);
-       
-        
+        Product? product = ProductController.products.FirstOrDefault(p => p.Id == id);
+
+
         return View(product);
     }
-    
+
     [HttpPost]
 
     public IActionResult AddToCart(int id, int quantity)
     {
-         Product product = ProductController.products.FirstOrDefault(p => p.Id == id);
-       
-         if(product == null)
+        Product? product = ProductController.products.FirstOrDefault(p => p.Id == id);
+
+        if (product == null)
         {
             return NotFound();
         }
@@ -37,7 +37,7 @@ public class CartController : Controller
             CartItem? item = cart.FirstOrDefault(c => c.Product.Id == id);
             if (item != null)
             {
-                item.Quantity+= quantity;
+                item.Quantity += quantity;
             }
             else
             {
@@ -71,10 +71,10 @@ public class CartController : Controller
     }
 
 
-        // public IActionResult Checkout()
-        // {
-        //     ViewBag.TotalAmount = cart.Sum(c => c.Product.Price * c.Quantity);
+    public IActionResult Checkout()
+    {
+        ViewBag.TotalAmount = cart.Sum(c => c.Product.Price * c.Quantity);
 
-        //     return View();
-        // }   
+        return View();
+    }
 }

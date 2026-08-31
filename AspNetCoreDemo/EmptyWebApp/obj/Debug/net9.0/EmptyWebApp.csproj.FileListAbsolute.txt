@@ -1,0 +1,8 @@
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.AssemblyInfoInputs.cache
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.AssemblyInfo.cs
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.csproj.CoreCompileInputs.cache
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.RazorAssemblyInfo.cache
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.RazorAssemblyInfo.cs
+D:\git hub\dotnet\AspNerCoreDemo\EmptyWebApp\obj\Debug\net9.0\EmptyWebApp.sourcelink.json

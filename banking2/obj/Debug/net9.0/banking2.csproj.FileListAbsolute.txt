@@ -1,0 +1,15 @@
+D:\git hub\dotnet\banking2\bin\Debug\net9.0\banking2.exe
+D:\git hub\dotnet\banking2\bin\Debug\net9.0\banking2.deps.json
+D:\git hub\dotnet\banking2\bin\Debug\net9.0\banking2.runtimeconfig.json
+D:\git hub\dotnet\banking2\bin\Debug\net9.0\banking2.dll
+D:\git hub\dotnet\banking2\bin\Debug\net9.0\banking2.pdb
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.GeneratedMSBuildEditorConfig.editorconfig
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.AssemblyInfoInputs.cache
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.AssemblyInfo.cs
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.csproj.CoreCompileInputs.cache
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.sourcelink.json
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.dll
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\refint\banking2.dll
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.pdb
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\banking2.genruntimeconfig.cache
+D:\git hub\dotnet\banking2\obj\Debug\net9.0\ref\banking2.dll

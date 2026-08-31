@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "YBAUBPecN8M=",
+  "success": true,
+  "projectFilePath": "D:\\git hub\\dotnet\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
