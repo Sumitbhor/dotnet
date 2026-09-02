@@ -1,0 +1,15 @@
+D:\git hub\dotnet\Indexer\bin\Debug\net9.0\Indexer.exe
+D:\git hub\dotnet\Indexer\bin\Debug\net9.0\Indexer.deps.json
+D:\git hub\dotnet\Indexer\bin\Debug\net9.0\Indexer.runtimeconfig.json
+D:\git hub\dotnet\Indexer\bin\Debug\net9.0\Indexer.dll
+D:\git hub\dotnet\Indexer\bin\Debug\net9.0\Indexer.pdb
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.GeneratedMSBuildEditorConfig.editorconfig
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.AssemblyInfoInputs.cache
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.AssemblyInfo.cs
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.csproj.CoreCompileInputs.cache
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.sourcelink.json
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.dll
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\refint\Indexer.dll
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.pdb
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\Indexer.genruntimeconfig.cache
+D:\git hub\dotnet\Indexer\obj\Debug\net9.0\ref\Indexer.dll
