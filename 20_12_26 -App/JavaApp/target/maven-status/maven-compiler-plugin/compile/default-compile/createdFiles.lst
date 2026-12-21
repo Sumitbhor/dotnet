@@ -1,0 +1,13 @@
+com\transflower\insurance\models\Policy.class
+com\transflower\insurance\models\LifePolicy.class
+com\transflower\insurance\services\InsuranceService.class
+com\transflower\insurance\models\Claim.class
+com\transflower\insurance\Main.class
+com\transflower\insurance\models\ClaimsOfficer.class
+com\transflower\insurance\models\Customer.class
+com\transflower\insurance\models\MotorPolicy.class
+com\transflower\insurance\models\Employee.class
+com\transflower\insurance\models\Manager.class
+com\transflower\insurance\models\HealthPolicy.class
+com\transflower\insurance\models\Payment.class
+com\transflower\insurance\models\Agent.class
