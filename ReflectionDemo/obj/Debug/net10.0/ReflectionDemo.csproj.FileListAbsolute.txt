@@ -1,0 +1,15 @@
+D:\Github\dotnet\ReflectionDemo\bin\Debug\net10.0\ReflectionDemo.exe
+D:\Github\dotnet\ReflectionDemo\bin\Debug\net10.0\ReflectionDemo.deps.json
+D:\Github\dotnet\ReflectionDemo\bin\Debug\net10.0\ReflectionDemo.runtimeconfig.json
+D:\Github\dotnet\ReflectionDemo\bin\Debug\net10.0\ReflectionDemo.dll
+D:\Github\dotnet\ReflectionDemo\bin\Debug\net10.0\ReflectionDemo.pdb
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.AssemblyInfoInputs.cache
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.AssemblyInfo.cs
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.csproj.CoreCompileInputs.cache
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.sourcelink.json
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.dll
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\refint\ReflectionDemo.dll
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.pdb
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ReflectionDemo.genruntimeconfig.cache
+D:\Github\dotnet\ReflectionDemo\obj\Debug\net10.0\ref\ReflectionDemo.dll
