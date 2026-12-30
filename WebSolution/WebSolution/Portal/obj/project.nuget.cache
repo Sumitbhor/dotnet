@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "y3IrhXDUaoI=",
+  "dgSpecHash": "+w1VFW3MpDc=",
   "success": true,
-  "projectFilePath": "D:\\tryout\\WebSolution\\Portal\\Portal.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "D:\\Github\\dotnet\\WebSolution\\WebSolution\\Portal\\Portal.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.19\\microsoft.netcore.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.19\\microsoft.windowsdesktop.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.19\\microsoft.aspnetcore.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.19\\microsoft.netcore.app.host.win-x64.9.0.19.nupkg.sha512"
+  ],
   "logs": []
 }

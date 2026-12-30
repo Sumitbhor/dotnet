@@ -7,7 +7,7 @@ class Program
     static void Main()
     {
         // 1. Get currently executing assembly
-        Assembly assembly = Assembly.LoadFile(@"D:\Github\dotnet\ReflectionDemo\bin\Debug\net10.0\ReflectionDemo.dll");
+        Assembly assembly = Assembly.LoadFile(@"C:\Users\sumit\Documents\ReflectionDemo.dll");
 
         // 2. Display assembly information
         Console.WriteLine("ASSEMBLY INFORMATION");

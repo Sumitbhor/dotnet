@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "GR56V2a6p4o=",
+  "dgSpecHash": "oy1RZAG7Vcc=",
   "success": true,
-  "projectFilePath": "D:\\git hub\\dotnet\\ECommerce\\Cataog\\Cataog.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "D:\\Github\\dotnet\\ECommerce\\Cataog\\Cataog.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.19\\microsoft.netcore.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.19\\microsoft.windowsdesktop.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.19\\microsoft.aspnetcore.app.ref.9.0.19.nupkg.sha512"
+  ],
   "logs": []
 }

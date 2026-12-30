@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("database connectivity")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc372f297de12c68349d187bfbeed5ab5772c206")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c3bfb49ba7f9ece74b9a63e1c726e162a15637d")]
 [assembly: System.Reflection.AssemblyProductAttribute("database connectivity")]
 [assembly: System.Reflection.AssemblyTitleAttribute("database connectivity")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

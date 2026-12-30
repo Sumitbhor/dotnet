@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "D:\\git hub\\dotnet\\ECommerce\\Test\\Test.csproj": {}
+    "D:\\Github\\dotnet\\ECommerce\\Test\\Test.csproj": {}
   },
   "projects": {
-    "D:\\git hub\\dotnet\\ECommerce\\Cataog\\Cataog.csproj": {
+    "D:\\Github\\dotnet\\ECommerce\\Cataog\\Cataog.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\git hub\\dotnet\\ECommerce\\Cataog\\Cataog.csproj",
+        "projectUniqueName": "D:\\Github\\dotnet\\ECommerce\\Cataog\\Cataog.csproj",
         "projectName": "Cataog",
-        "projectPath": "D:\\git hub\\dotnet\\ECommerce\\Cataog\\Cataog.csproj",
-        "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "D:\\git hub\\dotnet\\ECommerce\\Cataog\\obj\\",
+        "projectPath": "D:\\Github\\dotnet\\ECommerce\\Cataog\\Cataog.csproj",
+        "packagesPath": "C:\\Users\\sumit\\.nuget\\packages\\",
+        "outputPath": "D:\\Github\\dotnet\\ECommerce\\Cataog\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\sumit\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -24,6 +24,7 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {}
           }
@@ -38,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -54,26 +56,40 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\git hub\\dotnet\\ECommerce\\Test\\Test.csproj": {
+    "D:\\Github\\dotnet\\ECommerce\\Test\\Test.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\git hub\\dotnet\\ECommerce\\Test\\Test.csproj",
+        "projectUniqueName": "D:\\Github\\dotnet\\ECommerce\\Test\\Test.csproj",
         "projectName": "Test",
-        "projectPath": "D:\\git hub\\dotnet\\ECommerce\\Test\\Test.csproj",
-        "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "D:\\git hub\\dotnet\\ECommerce\\Test\\obj\\",
+        "projectPath": "D:\\Github\\dotnet\\ECommerce\\Test\\Test.csproj",
+        "packagesPath": "C:\\Users\\sumit\\.nuget\\packages\\",
+        "outputPath": "D:\\Github\\dotnet\\ECommerce\\Test\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\sumit\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -83,10 +99,11 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\git hub\\dotnet\\ECommerce\\Cataog\\Cataog.csproj": {
-                "projectPath": "D:\\git hub\\dotnet\\ECommerce\\Cataog\\Cataog.csproj"
+              "D:\\Github\\dotnet\\ECommerce\\Cataog\\Cataog.csproj": {
+                "projectPath": "D:\\Github\\dotnet\\ECommerce\\Cataog\\Cataog.csproj"
               }
             }
           }
@@ -101,10 +118,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -117,12 +135,30 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.19, 9.0.19]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

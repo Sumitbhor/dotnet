@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LICInsurance.Api/LICInsurance.Api.csproj" />
+  <Project Path="LICInsurance.Application/LICInsurance.Application.csproj" />
+  <Project Path="LICInsurance.Domain/LICInsurance.Domain.csproj" />
+  <Project Path="LICInsurance.Infrastructure/LICInsurance.Infrastructure.csproj" />
+</Solution>

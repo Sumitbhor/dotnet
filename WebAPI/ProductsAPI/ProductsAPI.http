@@ -1,0 +1,34 @@
+@ProductsAPI_HostAddress = http://localhost:5186
+
+### Get all flowers
+GET {{ProductsAPI_HostAddress}}/api/products
+Accept: application/json
+
+### Get a flower by ID
+GET {{ProductsAPI_HostAddress}}/api/products/23
+Accept: application/json
+
+### Add a flower
+POST {{ProductsAPI_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "id": 0,
+  "title": "Orchid",
+  "description": "Tropical flower",
+  "stock": 1200
+}
+
+### Update a flower
+PUT {{ProductsAPI_HostAddress}}/api/products/23
+Content-Type: application/json
+
+{
+  "id": 23,
+  "title": "Red Rose",
+  "description": "Valentine Flower",
+  "stock": 8500
+}
+
+### Delete a flower
+DELETE {{ProductsAPI_HostAddress}}/api/products/23

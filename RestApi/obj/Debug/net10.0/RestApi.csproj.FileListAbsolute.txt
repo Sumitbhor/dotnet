@@ -1,0 +1,9 @@
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.csproj.AssemblyReference.cache
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.AssemblyInfoInputs.cache
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.AssemblyInfo.cs
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.csproj.CoreCompileInputs.cache
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.MvcApplicationPartsAssemblyInfo.cs
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.MvcApplicationPartsAssemblyInfo.cache
+D:\Github\dotnet\RestApi\obj\Debug\net10.0\RestApi.sourcelink.json

@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "H3YwxmL2g8M=",
+  "dgSpecHash": "acyZd+b6ciQ=",
   "success": true,
-  "projectFilePath": "D:\\git hub\\dotnet\\Tryouts\\TestLib\\TestLib.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "D:\\Github\\dotnet\\Tryouts\\TestLib\\TestLib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.19\\microsoft.netcore.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.19\\microsoft.windowsdesktop.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.19\\microsoft.aspnetcore.app.ref.9.0.19.nupkg.sha512"
+  ],
   "logs": []
 }

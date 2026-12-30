@@ -1,0 +1,32 @@
+[
+  {
+    "id": 23,
+    "title": "Rose",
+    "description": "Valentine Flower",
+    "stock": 9000
+  },
+  {
+    "id": 24,
+    "title": "Sunflower",
+    "description": "Bright Yellow Flower",
+    "stock": 5000
+  },
+  {
+    "id": 25,
+    "title": "Lily",
+    "description": "White Decorative Flower",
+    "stock": 3000
+  },
+  {
+    "id": 26,
+    "title": "Tulip",
+    "description": "Spring Flower",
+    "stock": 4500
+  },
+  {
+    "id": 27,
+    "title": "Jasmine",
+    "description": "Fragrant Flower",
+    "stock": 7000
+  }
+]

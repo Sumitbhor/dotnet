@@ -1,0 +1,15 @@
+D:\Github\dotnet\MultithreadingDemo\bin\Debug\net10.0\MultithreadingDemo.exe
+D:\Github\dotnet\MultithreadingDemo\bin\Debug\net10.0\MultithreadingDemo.deps.json
+D:\Github\dotnet\MultithreadingDemo\bin\Debug\net10.0\MultithreadingDemo.runtimeconfig.json
+D:\Github\dotnet\MultithreadingDemo\bin\Debug\net10.0\MultithreadingDemo.dll
+D:\Github\dotnet\MultithreadingDemo\bin\Debug\net10.0\MultithreadingDemo.pdb
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.AssemblyInfoInputs.cache
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.AssemblyInfo.cs
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.csproj.CoreCompileInputs.cache
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.sourcelink.json
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.dll
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\refint\MultithreadingDemo.dll
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.pdb
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\MultithreadingDemo.genruntimeconfig.cache
+D:\Github\dotnet\MultithreadingDemo\obj\Debug\net10.0\ref\MultithreadingDemo.dll

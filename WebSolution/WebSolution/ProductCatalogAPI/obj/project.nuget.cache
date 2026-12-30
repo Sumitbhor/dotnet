@@ -1,24 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "6baYLrXmrfc=",
+  "dgSpecHash": "3/EOndqtkFA=",
   "success": true,
-  "projectFilePath": "D:\\tryout\\WebSolution\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
+  "projectFilePath": "D:\\Github\\dotnet\\WebSolution\\WebSolution\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\tfladmin\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
-    "C:\\Users\\tfladmin\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.19\\microsoft.netcore.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.19\\microsoft.windowsdesktop.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.19\\microsoft.aspnetcore.app.ref.9.0.19.nupkg.sha512",
+    "C:\\Users\\sumit\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.19\\microsoft.netcore.app.host.win-x64.9.0.19.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "D:\\tryout\\WebSolution\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
-      "warningLevel": 1,
-      "filePath": "D:\\tryout\\WebSolution\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
-      "libraryId": "Microsoft.OpenApi",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  "logs": []
 }

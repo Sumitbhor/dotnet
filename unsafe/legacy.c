@@ -4,9 +4,18 @@
 #include<stdlib.h>
 #include<string.h>
 
-void increment(int *value)
+
+
+typedef struct
 {
-    (*value)++;
+    int id;
+    float salary;
+} Employee;
+
+
+void increment(int *ptr)
+{
+    (* ptr)++;
 }
 
 void process(int *input, int *output, int size)
@@ -16,12 +25,6 @@ void process(int *input, int *output, int size)
         output[i] = input[i] * 2;
     }
 }
-
-typedef struct
-{
-    int id;
-    float salary;
-} Employee;
 
 void increase_salary(Employee *employee)
 {
