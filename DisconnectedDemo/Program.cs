@@ -14,10 +14,6 @@ class Program
 
         MySqlDataAdapter adapter;
 
-        // =====================================
-        // 1. FETCH DATA FROM MYSQL
-        // =====================================
-
         using (MySqlConnection connection =
                new MySqlConnection(connectionString))
         {
@@ -31,19 +27,13 @@ class Program
 
         Console.WriteLine("Database connection closed.");
 
-        // =====================================
-        // 2. ACCESS DATASET
-        // =====================================
-
         DataTable table = ds.Tables["Students"];
 
-        // Configure primary key
         table.PrimaryKey = new DataColumn[]
         {
             table.Columns["Id"]
         };
 
-        // Configure temporary IDs
         DataColumn idColumn = table.Columns["Id"];
 
         idColumn.AutoIncrement = true;
@@ -53,10 +43,6 @@ class Program
         Console.WriteLine("\nOriginal Students:");
 
         DisplayStudents(table);
-
-        // =====================================
-        // 3. INSERT STUDENT IN MEMORY
-        // =====================================
 
         DataRow newStudent = table.NewRow();
 
@@ -68,10 +54,6 @@ class Program
 
         Console.WriteLine("\nStudent added in memory.");
 
-        // =====================================
-        // 4. UPDATE STUDENT IN MEMORY
-        // =====================================
-
         DataRow student = table.Rows.Find(1);
 
         if (student != null)
@@ -80,10 +62,6 @@ class Program
         }
 
         Console.WriteLine("Student updated in memory.");
-
-        // =====================================
-        // 5. DELETE STUDENT IN MEMORY
-        // =====================================
 
         DataRow deleteStudent = table.Rows.Find(2);
 
@@ -94,18 +72,9 @@ class Program
 
         Console.WriteLine("Student deleted in memory.");
 
-        // =====================================
-        // 6. DISPLAY MODIFIED DATA
-        // =====================================
-
         Console.WriteLine("\nAfter Memory Operations:");
 
         DisplayStudents(table);
-
-        // =====================================
-        // 7. SAVE CHANGES TO MYSQL
-        // =====================================
-
         using (MySqlConnection connection =
                new MySqlConnection(connectionString))
         {
@@ -126,10 +95,6 @@ class Program
 
         Console.WriteLine("\nChanges successfully saved to MySQL!");
 
-        // =====================================
-        // 8. FETCH UPDATED DATABASE RECORDS
-        // =====================================
-
         DataSet finalDataSet = new DataSet();
 
         using (MySqlConnection connection =
@@ -145,15 +110,11 @@ class Program
         DisplayStudents(finalDataSet.Tables["Students"]);
     }
 
-    // =====================================
-    // DISPLAY STUDENTS
-    // =====================================
-
     static void DisplayStudents(DataTable table)
     {
         foreach (DataRow row in table.Rows)
         {
-            // Ignore deleted rows
+ 
             if (row.RowState == DataRowState.Deleted)
             {
                 continue;

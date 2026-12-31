@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DisconnectedDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd9fc86f5f86906af71a505fe57a769dcd3560ff")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72dcf8e56b5673f222162844e1cc3e9ac6e72d74")]
 [assembly: System.Reflection.AssemblyProductAttribute("DisconnectedDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DisconnectedDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
